@@ -10,6 +10,12 @@
 !.yarn/releases
 !.yarn/versions
 
+# backend dependencies and database
+/backend/node_modules
+/backend/.env
+/backend/prisma/dev.db
+/backend/prisma/dev.db-journal
+
 # testing
 /coverage
 
@@ -23,6 +29,8 @@
 # misc
 .DS_Store
 *.pem
+*.exe
+*.jar
 
 # debug
 npm-debug.log*
